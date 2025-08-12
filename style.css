@@ -1,0 +1,13 @@
+.jumbotron {
+    background-color: dimgrey;
+    color: white;
+   
+    text-align: center;
+    font-style: italic;
+    height: 85vh;
+}
+
+
+section {
+    padding-top: 5rem;
+}
